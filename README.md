@@ -1,9 +1,9 @@
-# HATS-2026-12-13-d05c20f [NOSYSCFW]
+# HATS-2026-12-14-1169a91 [NOSYSCFW]
 # HATS Pack Summary
 
-**Generated on:** 13-12-2026 21:25:38 UTC  
+**Generated on:** 14-12-2026 21:21:20 UTC  
 **Builder Version:** 2.0.2-CLI  
-**Content Hash:** d05c20f  
+**Content Hash:** 1169a91  
 **Supported Firmware:** Up to 23.6.0  
 
 ---
@@ -11,7 +11,7 @@
 ## CHANGELOG (What's New Since Last Build)
 
 ### Version Updates:
-- **Horizon-OC:** 2.6.1 -> **2.6.2**
+- **Hekatos-nosyscfw:** 6.5.5 -> **6.5.6**
 
 ---
 
@@ -20,7 +20,7 @@
 ### ESSENTIAL
 - **ARCropolis** (v4.1.4) - Raytwo/ARCropolis
 - **Atmosphere** (1.12.3) - atmosphere-nx/atmosphere
-- **Hekatos-nosyscfw** (6.5.5) - sthetix/hekatos
+- **Hekatos-nosyscfw** (6.5.6) - sthetix/hekatos
 - **Horizon-OC** (2.6.2) - Horizon-OC/Horizon-OC
 - **UltimateTrainingModpack** (v7.1.1) - jugeeya/UltimateTrainingModpack
 - **imgui-smash** (v1.1.0) - Coolsonickirby/imgui-smash
